@@ -51,7 +51,7 @@ Passionate about building scalable backend systems and solving problems using al
 
 <p align="center">
 
-<a href="mailto:abdalrhmangaber2@gmail.com?subject=Hello&body=I want to contact you">
+<a href="mailto:abdalrhmangaber2@gmail.com">
   <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"/>
 </a>
 
